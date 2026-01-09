@@ -1,0 +1,101 @@
+name: Prevently
+options:
+  bundleIdPrefix: com.prevently
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+
+configs:
+  Debug: debug
+  Release: release
+
+targets:
+  Prevently:
+    type: application
+    platform: iOS
+    sources:
+      - path: Prevently
+        excludes:
+          - Resources/Configuration/*.xcconfig
+    resources:
+      - path: Prevently/Resources/Assets.xcassets
+      - path: Prevently/Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.prevently
+        INFOPLIST_FILE: Prevently/Resources/Info.plist
+        DEVELOPMENT_TEAM: ""  # Set your team ID here
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"  # iPhone and iPad
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+          APP_ENVIRONMENT: local
+          API_BASE_URL: "http://localhost:8080"
+          CLOUDKIT_CONTAINER_IDENTIFIER: "iCloud.com.prevently.dev"
+        Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+          APP_ENVIRONMENT: production
+          API_BASE_URL: "https://api.prevently.com"
+          CLOUDKIT_CONTAINER_IDENTIFIER: "iCloud.com.prevently"
+    entitlements:
+      path: Prevently/Prevently.entitlements
+      properties:
+        com.apple.developer.applesignin:
+          - Default
+        com.apple.developer.icloud-services:
+          - CloudKit
+        com.apple.developer.icloud-container-identifiers:
+          - $(CLOUDKIT_CONTAINER_IDENTIFIER)
+
+  PreventlyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: PreventlyTests
+    dependencies:
+      - target: Prevently
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.prevently.tests
+
+schemes:
+  Prevently-Local:
+    build:
+      targets:
+        Prevently: all
+        PreventlyTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - PreventlyTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
+
+  Prevently-Production:
+    build:
+      targets:
+        Prevently: all
+        PreventlyTests: [test]
+    run:
+      config: Release
+    test:
+      config: Release
+      targets:
+        - PreventlyTests
+    profile:
+      config: Release
+    analyze:
+      config: Release
+    archive:
+      config: Release

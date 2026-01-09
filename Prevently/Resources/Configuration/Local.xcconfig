@@ -1,0 +1,16 @@
+// Local Development Configuration
+// This file contains build settings for the local development environment
+
+// API Configuration
+API_BASE_URL = http:/$()/localhost:8080
+APP_ENVIRONMENT = local
+
+// Feature Flags
+ENABLE_DEBUG_LOGGING = YES
+ENABLE_MOCK_DATA = YES
+
+// CloudKit Configuration (Development Container)
+CLOUDKIT_CONTAINER_IDENTIFIER = iCloud.com.dailybreviary.dev
+
+// Bundle Identifier (Development)
+PRODUCT_BUNDLE_IDENTIFIER = com.dailybreviary.dev

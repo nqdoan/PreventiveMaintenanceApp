@@ -1,0 +1,16 @@
+// Production Configuration
+// This file contains build settings for the production environment
+
+// API Configuration
+API_BASE_URL = https:/$()/api.dailybreviary.com
+APP_ENVIRONMENT = production
+
+// Feature Flags
+ENABLE_DEBUG_LOGGING = NO
+ENABLE_MOCK_DATA = NO
+
+// CloudKit Configuration (Production Container)
+CLOUDKIT_CONTAINER_IDENTIFIER = iCloud.com.dailybreviary
+
+// Bundle Identifier (Production)
+PRODUCT_BUNDLE_IDENTIFIER = com.dailybreviary

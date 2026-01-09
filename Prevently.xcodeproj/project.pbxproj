@@ -1,0 +1,508 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		569DFE7A8C4B02D155560860 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59D64B339812E5CAD3276264 /* Assets.xcassets */; };
+		6901A9C752D6302EBB586D2D /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABED1300C7FE2D20E4E49842 /* LoginView.swift */; };
+		9978F7E789BACF43E6BA21F9 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776E2D8A558BD83615BC8F86 /* User.swift */; };
+		9FAFC3712C39DC65F7FDE93C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DDD804DE1AD161206189011 /* ContentView.swift */; };
+		AB83A3F3F5EADA627E9951A1 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7FACC47BB688B43BD714234 /* AppConfiguration.swift */; };
+		BC11EE938947CA164DEAD669 /* Environment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E3D3187DE0AD2A9D948FA88 /* Environment.swift */; };
+		C92C31BF4E19BB07151046F2 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A67D5A019B245170A099CFA /* SignUpView.swift */; };
+		EABA7B9B7AC3C78614187325 /* SubscriptionTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BC4A271D385AC4D20E5B09 /* SubscriptionTier.swift */; };
+		F59932A0A5C8D0A67FC4BF9D /* PreventlyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9463B274C902F532E0FC35FB /* PreventlyApp.swift */; };
+		F800943209AF283318E69CDD /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334E2C863A3A4021586A1BFD /* AuthenticationService.swift */; };
+		F818825A810344B0775554E7 /* PreventlyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F33F96EF4CBDF12CFD93F0 /* PreventlyTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF6F0D67E311C7604A63B8FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12EFF7D2BC28A7A3639DBC52 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89A19F74826AB95E2638D71A;
+			remoteInfo = Prevently;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		196403F2A1138C834045DAD4 /* Prevently.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Prevently.entitlements; sourceTree = "<group>"; };
+		1A67D5A019B245170A099CFA /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		334E2C863A3A4021586A1BFD /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationService.swift; sourceTree = "<group>"; };
+		59D64B339812E5CAD3276264 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		776E2D8A558BD83615BC8F86 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		862439409A02A668AE8B2BC1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8D584AB4F2DA1E9B950936DF /* PreventlyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PreventlyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E3D3187DE0AD2A9D948FA88 /* Environment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Environment.swift; sourceTree = "<group>"; };
+		9463B274C902F532E0FC35FB /* PreventlyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreventlyApp.swift; sourceTree = "<group>"; };
+		9DDD804DE1AD161206189011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A0F33F96EF4CBDF12CFD93F0 /* PreventlyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreventlyTests.swift; sourceTree = "<group>"; };
+		ABED1300C7FE2D20E4E49842 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B8BC4A271D385AC4D20E5B09 /* SubscriptionTier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionTier.swift; sourceTree = "<group>"; };
+		F7FACC47BB688B43BD714234 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		FFE8DCF65577F95D119DC341 /* Prevently.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Prevently.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		01581223A9194E15441AA1FC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				59D64B339812E5CAD3276264 /* Assets.xcassets */,
+				862439409A02A668AE8B2BC1 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		0A4497EE45FD28311F2F2918 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				334E2C863A3A4021586A1BFD /* AuthenticationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1E98669376871403193CF3CE /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				8E3D3187DE0AD2A9D948FA88 /* Environment.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		3BECAFB0085B8F2C9E86F27D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FFE8DCF65577F95D119DC341 /* Prevently.app */,
+				8D584AB4F2DA1E9B950936DF /* PreventlyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		41D179C21A1B69D659658A5D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9DDD804DE1AD161206189011 /* ContentView.swift */,
+				6E199A7E8729092EB86B8C1B /* Authentication */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4C703FA290D471567D554DCA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F7FACC47BB688B43BD714234 /* AppConfiguration.swift */,
+				9463B274C902F532E0FC35FB /* PreventlyApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5C63FE0F9D5A4BCBFB7C1E48 /* PreventlyTests */ = {
+			isa = PBXGroup;
+			children = (
+				A0F33F96EF4CBDF12CFD93F0 /* PreventlyTests.swift */,
+			);
+			path = PreventlyTests;
+			sourceTree = "<group>";
+		};
+		6E199A7E8729092EB86B8C1B /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				ABED1300C7FE2D20E4E49842 /* LoginView.swift */,
+				1A67D5A019B245170A099CFA /* SignUpView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		A4DD428BFE80D4224741BD4F /* Prevently */ = {
+			isa = PBXGroup;
+			children = (
+				196403F2A1138C834045DAD4 /* Prevently.entitlements */,
+				4C703FA290D471567D554DCA /* App */,
+				A89AB7810092020249456141 /* Models */,
+				01581223A9194E15441AA1FC /* Resources */,
+				0A4497EE45FD28311F2F2918 /* Services */,
+				1E98669376871403193CF3CE /* Utilities */,
+				41D179C21A1B69D659658A5D /* Views */,
+			);
+			path = Prevently;
+			sourceTree = "<group>";
+		};
+		A89AB7810092020249456141 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B8BC4A271D385AC4D20E5B09 /* SubscriptionTier.swift */,
+				776E2D8A558BD83615BC8F86 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A8D4E7D195602349173ACDF4 = {
+			isa = PBXGroup;
+			children = (
+				A4DD428BFE80D4224741BD4F /* Prevently */,
+				5C63FE0F9D5A4BCBFB7C1E48 /* PreventlyTests */,
+				3BECAFB0085B8F2C9E86F27D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1FD0CDF2CBF7377959C696BF /* PreventlyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAD6EE8615E8C61BB7370AB0 /* Build configuration list for PBXNativeTarget "PreventlyTests" */;
+			buildPhases = (
+				E1A8CF0CACFCA7EB0B9A5790 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6C86B47F2044E17E07852220 /* PBXTargetDependency */,
+			);
+			name = PreventlyTests;
+			packageProductDependencies = (
+			);
+			productName = PreventlyTests;
+			productReference = 8D584AB4F2DA1E9B950936DF /* PreventlyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		89A19F74826AB95E2638D71A /* Prevently */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3ABB2BF8208266118FFA5CB /* Build configuration list for PBXNativeTarget "Prevently" */;
+			buildPhases = (
+				D590D0E24B8524F1129FB9B6 /* Sources */,
+				94578BDD1E418C5C3AD3D0BB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Prevently;
+			packageProductDependencies = (
+			);
+			productName = Prevently;
+			productReference = FFE8DCF65577F95D119DC341 /* Prevently.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		12EFF7D2BC28A7A3639DBC52 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					89A19F74826AB95E2638D71A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E961498ABDC2D08FADEB6D90 /* Build configuration list for PBXProject "Prevently" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A8D4E7D195602349173ACDF4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				89A19F74826AB95E2638D71A /* Prevently */,
+				1FD0CDF2CBF7377959C696BF /* PreventlyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		94578BDD1E418C5C3AD3D0BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				569DFE7A8C4B02D155560860 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D590D0E24B8524F1129FB9B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB83A3F3F5EADA627E9951A1 /* AppConfiguration.swift in Sources */,
+				F800943209AF283318E69CDD /* AuthenticationService.swift in Sources */,
+				9FAFC3712C39DC65F7FDE93C /* ContentView.swift in Sources */,
+				F59932A0A5C8D0A67FC4BF9D /* PreventlyApp.swift in Sources */,
+				BC11EE938947CA164DEAD669 /* Environment.swift in Sources */,
+				6901A9C752D6302EBB586D2D /* LoginView.swift in Sources */,
+				C92C31BF4E19BB07151046F2 /* SignUpView.swift in Sources */,
+				EABA7B9B7AC3C78614187325 /* SubscriptionTier.swift in Sources */,
+				9978F7E789BACF43E6BA21F9 /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1A8CF0CACFCA7EB0B9A5790 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F818825A810344B0775554E7 /* PreventlyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6C86B47F2044E17E07852220 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 89A19F74826AB95E2638D71A /* Prevently */;
+			targetProxy = EF6F0D67E311C7604A63B8FE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4FE7B3196A652C03A2AEF8A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prevently.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Prevently.app/Prevently";
+			};
+			name = Release;
+		};
+		5A17DB3198D9A3D1211BCFAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				API_BASE_URL = "https://api.prevently.com";
+				APP_ENVIRONMENT = production;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLOUDKIT_CONTAINER_IDENTIFIER = iCloud.com.prevently;
+				CODE_SIGN_ENTITLEMENTS = Prevently/Prevently.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Prevently/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prevently;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C105B7052261FCA30D63985D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DEDCF3CFBBD303CA67198955 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E3C169BC95F876249D8DD9FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prevently.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Prevently.app/Prevently";
+			};
+			name = Debug;
+		};
+		F235D756E442F1B08BB7483E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				API_BASE_URL = "http://localhost:8080";
+				APP_ENVIRONMENT = local;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLOUDKIT_CONTAINER_IDENTIFIER = iCloud.com.prevently.dev;
+				CODE_SIGN_ENTITLEMENTS = Prevently/Prevently.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Prevently/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prevently;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAD6EE8615E8C61BB7370AB0 /* Build configuration list for PBXNativeTarget "PreventlyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3C169BC95F876249D8DD9FE /* Debug */,
+				4FE7B3196A652C03A2AEF8A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3ABB2BF8208266118FFA5CB /* Build configuration list for PBXNativeTarget "Prevently" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F235D756E442F1B08BB7483E /* Debug */,
+				5A17DB3198D9A3D1211BCFAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E961498ABDC2D08FADEB6D90 /* Build configuration list for PBXProject "Prevently" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C105B7052261FCA30D63985D /* Debug */,
+				DEDCF3CFBBD303CA67198955 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 12EFF7D2BC28A7A3639DBC52 /* Project object */;
+}
